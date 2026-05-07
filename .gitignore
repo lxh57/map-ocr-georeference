@@ -1,0 +1,27 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# VSCode
+.vscode/
+
+# Environment
+.env
+mapillary_env/
+.venv/
+
+# Ignore folder riêng
+StreetLight/
+son_tra_out/
+
+# Large files
+*.pt
+*.pth
+*.ckpt
+
+# Notebook cache
+.ipynb_checkpoints/
+
+*.html
+*.geojson
